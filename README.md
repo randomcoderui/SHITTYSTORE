@@ -1,13 +1,14 @@
 # SHITTYSTORE
 Install apps via Google Play with an external account while enrolled.
 
+(SECONDARY EXTERNAL ACCOUNTS HAVE TO BE BLOCKED, OTHER WISE I HAVE NO CLUE WHY YOU WOULD DO THIS)
 patched: TBA
 
 Prerequisites:
 
 - Chromebook (should work on all devices)
 - Unpatched version (TBA)
-- Play Store access, secondary accounts allowed.
+- Play Store access, secondary external accounts allowed.
 - Brain
 
 1. Powerwash, set up as usual. Upon logging in, turn off your Wi-Fi.
