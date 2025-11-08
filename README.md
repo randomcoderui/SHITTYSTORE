@@ -1,11 +1,14 @@
 # SHITTYSTORE
 Install apps via Google Play with an external account while enrolled.
 
+patched: TBA
+
 Prerequisites:
 
-- Chromebook
+- Chromebook (should work on all devices)
 - Play Store access, secondary accounts allowed.
 - Brain
+- Unpatched version (TBA)
 
 1. Powerwash, set up as usual. Upon logging in, turn off your Wi-Fi.
 2. Wait for the Play Store installation error to appear.
@@ -14,3 +17,5 @@ Prerequisites:
 5. Wait for the Play Store to finish installing. Wait for the "Play Protect is on" notification. If it doesn't pop up directly, use the taskbar to check for notifications. Click "Play Protect is on," return to the main Play Store menu, and then go to the account selector. Click the drop-down multiple times to see if the external account shows.
 
 Congrats, you have full unrestricted access to the Play Store until it is closed or refreshed (from being inactive).
+(Or until you change to your managed account, I don't know why you would do that. If you do, you're a frickin idiot.)
+
