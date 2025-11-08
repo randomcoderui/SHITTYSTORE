@@ -19,3 +19,7 @@ Prerequisites:
 Congrats, you have full unrestricted access to the Play Store until it is closed or refreshed (from being inactive).
 (Or until you change to your managed account, I don't know why you would do that. If you do, you're a frickin idiot.)
 
+# CREDITS
+
+all me, for finding and reporting this exploit. 0x06cf on discord.
+thanks to the crosbreaker discord ig.
