@@ -6,9 +6,9 @@ patched: TBA
 Prerequisites:
 
 - Chromebook (should work on all devices)
+- Unpatched version (TBA)
 - Play Store access, secondary accounts allowed.
 - Brain
-- Unpatched version (TBA)
 
 1. Powerwash, set up as usual. Upon logging in, turn off your Wi-Fi.
 2. Wait for the Play Store installation error to appear.
