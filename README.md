@@ -2,6 +2,7 @@
 Install apps via Google Play with an external account while enrolled.
 
 (SECONDARY EXTERNAL ACCOUNTS HAVE TO BE BLOCKED, OTHER WISE I HAVE NO CLUE WHY YOU WOULD DO THIS)
+
 patched: TBA
 
 Prerequisites:
