@@ -1,6 +1,8 @@
 # SHITTYSTORE
 Install apps via Google Play while enrolled via unmanaged window (no policies)
 
+Full version is a google doc [**Here**](https://docs.google.com/document/d/1Xot_ANcvltCZWy5FwJd-fLycQn3laxej59L4-F6nWY0/)
+
 Please also note the apps will delete themselves after a policy check occurs. However, there are ways to keep them for a while. (See [**FAQ**](https://github.com/crosbreaker/SHITTYSTORE/edit/main/README.md#faqtroubleshooting))
 
 __patched: TBA__
