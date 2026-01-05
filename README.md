@@ -15,6 +15,8 @@ Prerequisites:
 
 poc has no justice to how hard it is to do, though, i can say confidently that method 1 has abnormally higher chances then method 2.
 
+**FAQ and Troubleshooting** is in [**HERE**](https://github.com/crosbreaker/SHITTYSTORE/blob/main/FAQ.md)
+
 # Method ([Link](https://drive.google.com/file/d/18qyVSOxYtHxTqfp6nmkYpOMIcYNh7R1H/))
 1. Powerwash, set up as usual. Upon logging in, turn off your Wi-Fi.
 1a. Sign out and delete your account. Continue by re-adding your account and log in, before turning off wifi.
