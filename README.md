@@ -3,7 +3,7 @@ Install apps via Google Play while enrolled via unmanaged window (no policies)
 
 Full version is a google doc [**Here**](https://docs.google.com/document/d/1Xot_ANcvltCZWy5FwJd-fLycQn3laxej59L4-F6nWY0/)
 
-Please also note the apps will delete themselves after a policy check occurs. However, there are ways to keep them for a while. (See [**FAQ**](https://github.com/crosbreaker/SHITTYSTORE/edit/main/README.md#faqtroubleshooting))
+Please also note the apps will delete themselves after a restart/and or a policy check occurs. However, there are ways to keep them for a while. (See [**FAQ**](https://github.com/crosbreaker/SHITTYSTORE/edit/main/README.md#faqtroubleshooting))
 
 __patched: TBA__
 
@@ -22,7 +22,7 @@ Don’t report this through Google’s VRP. We already did. They ignored us for 
 
 poc has no justice to how hard it is to do, though, i can say confidently that method 1 has abnormally higher chances then method 2.
 
-**FAQ and Troubleshooting** is in [**HERE**](https://github.com/crosbreaker/SHITTYSTORE/blob/main/FAQ.md)
+**FAQ and Troubleshooting** is in [**HERE**]([https://github.com/crosbreaker/SHITTYSTORE/blob/main/FAQ.md](https://github.com/crosbreaker/SHITTYSTORE/edit/main/README.md#faqtroubleshooting)
 # Method ([Link](https://drive.google.com/file/d/18qyVSOxYtHxTqfp6nmkYpOMIcYNh7R1H/))
 1. Powerwash, set up as usual. Upon logging in, turn off your Wi-Fi.
 1a. Sign out and delete your account. Continue by re-adding your account and log in, before turning off wifi.
@@ -42,10 +42,10 @@ __Congrats, you have full unrestricted access to the Play Store until it is clos
  This isn’t guaranteed to work every time. It’s also harder on newer, faster Chromebooks. Slower devices give you more time before policies kick in. You usually have under 1–2 seconds before policies take place (on a slow Chromebook, faster Chromebooks will enforce this faster.)
 
 **“It says ‘Deleted by admin’ — am I caught?”**
- Nope. That’s just ChromeOS doing a policy check and cleaning things up. Your admin doesn’t get notified and didn’t delete anything themselves.
+ Nope. That’s just ChromeOS doing a policy check and cleaning things up after a reboot. try to not reboot inorder to prevent this from happening. Your admin doesn’t get notified and didn’t delete anything themselves.
 
 **“How do I stop the apps from being deleted?”**
- You can’t stop it completely. Once you sign out or reboot, ChromeOS will re-check policies and remove blocked apps. Your best bet is to keep at least one of the apps open at all times — that usually delays deletion for a few hours. The best strategy is to go to school, Powerwash in the morning, and then do this exploit. You will now be able to play Roblox during class!
+ You can’t stop it completely. Once you sign out or reboot, ChromeOS will re-check policies and remove blocked apps. Your best bet is to keep at least one of the apps open at all times — that usually delays deletion for a few hours if you dont reboot/log out. The best strategy is to go to school, Powerwash in the morning, and then do this exploit. You will now be able to play Roblox during class!
 
 **“Why does this even work?”**
  Because ChromeOS is weird. The Play Store setup happens before policies finish loading. So when the Play Protect screen shows up, the system still thinks it’s unrestricted, which opens a small window where you can do pretty much anything.
