@@ -35,10 +35,10 @@ Congrats, you have full unrestricted access to the Play Store until it is closed
 
 Xenophobics (0x06cf) | Finding this bug
 
-Crosbreaker/Wininit | Testing
+Crosbreaker/Wininit | Testing, confirmed apps don't show in gac.
 
-Crosbreaker/Carbon | Existing lmfao and getting me to stop skidding
+Crosbreaker/Lxrd | Testing, confirmed root cause and confirmed method 2 works.
 
-Crosbreaker/Lxrd | Tuff!
+Crosbreaker/Carbon | Existing lmfao and getting me to stop skidding.
 
 Crosbreaker | skidding. fanx!
