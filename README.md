@@ -37,7 +37,7 @@ Xenophobics (0x06cf) | Finding this bug
 
 Crosbreaker/Wininit | Testing
 
-Crosbreaker/Carbon | Existing lmfao
+Crosbreaker/Carbon | Existing lmfao and getting me to stop skidding
 
 Crosbreaker/Lxrd | Tuff!
 
