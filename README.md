@@ -15,7 +15,7 @@ Prerequisites:
 
 poc has no justice to how hard it is to do, though, i can say confidently that method 1 has abnormally higher chances then method 2.
 
-# Method ([Link](https://drive.google.com/file/d/1xbYVIt83bj-g0CEgJKgL99l4LIBgwDO8/view] ))
+# Method ([Link](https://drive.google.com/file/d/1xbYVIt83bj-g0CEgJKgL99l4LIBgwDO8/))
 1. Powerwash, set up as usual. Upon logging in, turn off your Wi-Fi.
 1a. Sign out and delete your account. Continue by re-adding your account and log in, before turning off wifi.
 2. Wait for the Play Store installation error to appear.
@@ -23,7 +23,7 @@ poc has no justice to how hard it is to do, though, i can say confidently that m
 4. Turn Wi-Fi back on, retry installation in the error window. Then click "add Google account" (if this doesnt show move to **method 2** and create a new account as quickly as you can. Make sure you have created the account before installation has completed; otherwise, that external account might not show (meaning you might have to restart the process. Check out step 5).
 5. Wait for the Play Store to finish installing. Wait for the "Play Protect is on" notification. If it doesn't pop up directly, use the taskbar to check for notifications. Click "Play Protect is on," return to the main Play Store menu, and then go to the account selector. Click the drop-down multiple times to see if the external account shows.
 
-# Method 2 ([Link2](https://drive.google.com/file/d/1qFe_mG3_IU_zA4lG9ShiR4fxhaIKsmHP/view] ))
+# Method 2 ([Link2](https://drive.google.com/file/d/1qFe_mG3_IU_zA4lG9ShiR4fxhaIKsmHP/))
 1. Continue after step 2 in method 1.
 2. Turn wifi back on, and retry installation.
 3. Wait for the Play Store to finish installing. Wait for the "Play Protect is on" notification. If it doesn't pop up directly, open the notification center. Click the "Play Protect is on" notification, then return to the main Play Store menu, it will show a unmanaged play store under your account.
